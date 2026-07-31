@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hộ Chiếu 3D - Nalomaker Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @media print {
+            .no-print { display: none !important; }
+            body { background: white; padding: 0; }
+            .shadow-xl { box-shadow: none !important; }
+        }
+    </style>
+</head>
+<body class="bg-slate-100 min-h-screen py-8 px-4 font-sans">
+
+    <div class="max-w-3xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+        
+        <!-- Header -->
+        <div class="bg-slate-900 text-white p-6 text-center relative">
+            <span class="text-xs font-semibold uppercase tracking-widest text-amber-400">Nalomaker Studio</span>
+            <h1 class="text-3xl font-extrabold mt-1 text-amber-300 tracking-wide">HỘ CHIẾU 3D</h1>
+            <p class="text-sm text-slate-300 font-medium">3D-KIDS PASSPORT</p>
+        </div>
+
+        <div class="p-6 md:p-8 space-y-8">
+
+            <!-- Thông tin cá nhân -->
+            <section class="bg-slate-50 p-5 rounded-xl border border-slate-200">
+                <h2 class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-id-card text-amber-500"></i> Thông Tin Chủ Hộ Chiếu
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-500 uppercase">Họ và tên</label>
+                        <input type="text" placeholder="Nhập tên học viên..." class="w-full mt-1 p-2 bg-white border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-amber-500 outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-500 uppercase">Mã học viên</label>
+                        <input type="text" placeholder="NLM-XXX" class="w-full mt-1 p-2 bg-white border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-amber-500 outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-500 uppercase">Lớp / Khoá</label>
+                        <input type="text" placeholder="Tên lớp/khoá học" class="w-full mt-1 p-2 bg-white border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-amber-500 outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-500 uppercase">Ngày cấp</label>
+                        <input type="date" class="w-full mt-1 p-2 bg-white border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-amber-500 outline-none">
+                    </div>
+                </div>
+
+                <div class="mt-4 p-3 bg-amber-50 border-l-4 border-amber-400 text-xs text-amber-900 italic rounded-r-lg">
+                    "Tôi, nhà sáng tạo nhí, cam kết khám phá thế giới in 3D bằng sự tò mò, cẩn thận và tinh thần không ngại thử-sai."
+                </div>
+            </section>
+
+            <!-- Lộ trình học tập -->
+            <section class="space-y-4">
+                <h2 class="text-lg font-bold text-slate-800 flex items-center gap-2">
+                    <i class="fa-solid fa-route text-amber-500"></i> Hành Trình Sáng Tạo
+                </h2>
+
+                <!-- Chặng 1 -->
+                <div>
+                    <h3 class="text-sm font-bold text-amber-600 bg-amber-50 px-3 py-1 rounded-md inline-block mb-2">Chặng 1 (Buổi 1 – 6)</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+                        <div class="p-2.5 bg-slate-50 rounded-lg border border-slate-200"><strong>B1:</strong> Thám hiểm phòng Lab - Chiếc máy in bí ẩn</div>
+                        <div class="p-2.5 bg-slate-50 rounded-lg border border-slate-200"><strong>B2:</strong> Tấm khiên danh tính - Bảng tên cá nhân</div>
+                        <div class="p-2.5 bg-slate-50 rounded-lg border border-slate-200"><strong>B3:</strong> Lego Custom - Thử thách thiết kế</div>
+                        <div class="p-2.5 bg-slate-50 rounded-lg border border-slate-200"><strong>B4:</strong> Kỹ sư nhí - Hộp bút hình khối thông minh</div>
+                        <div class="p-2.5 bg-slate-50 rounded-lg border border-slate-200"><strong>B5:</strong> Bí mật Cầu vượt - Overhang & Support</div>
+                        <div class="p-2.5 bg-slate-50 rounded-lg border border-slate-200"><strong>B6:</strong> Con dấu bí mật - Dự án liên kết</div>
+                    </div>
+                </div>
+
+                <!-- Chặng 2 -->
+                <div class="pt-2">
+                    <h3 class="text-sm font-bold text-amber-600 bg-amber-50 px-3 py-1 rounded-md inline-block mb-2">Chặng 2 (Buổi 7 – 12)</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+                        <div class="p-2.5 bg-slate-50 rounded-lg border border-slate-200"><strong>B7:</strong> Con quay Spinner - Dự án liên kết</div>
+                        <div class="p-2.5 bg-slate-50 rounded-lg border border-slate-200"><strong>B8:</strong> Hội chợ Đổi quà - Mini Marketplace</div>
+                        <div class="p-2.5 bg-slate-50 rounded-lg border border-slate-200"><strong>B9:</strong> Đồ án: Phác thảo - Ý tưởng & Đo đạc</div>
+                        <div class="p-2.5 bg-slate-50 rounded-lg border border-slate-200"><strong>B10:</strong> Đồ án: Thiết kế nâng cao</div>
+                        <div class="p-2.5 bg-slate-50 rounded-lg border border-slate-200"><strong>B11:</strong> Đồ án: Bấm máy in - Xử lý hậu kỳ</div>
+                        <div class="p-2.5 bg-slate-50 rounded-lg border border-slate-200"><strong>B12:</strong> Ngày hội Pitching - Trao chứng chỉ</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Kỹ năng đã chinh phục -->
+            <section class="bg-slate-50 p-5 rounded-xl border border-slate-200">
+                <h2 class="text-lg font-bold text-slate-800 mb-3 flex items-center gap-2">
+                    <i class="fa-solid fa-circle-check text-green-500"></i> Kỹ Năng Đã Chinh Phục
+                </h2>
+                <div class="space-y-2 text-sm">
+                    <label class="flex items-start gap-2 cursor-pointer"><input type="checkbox" class="mt-1 accent-amber-500"> <span><b>An toàn phòng Lab:</b> Nhận biết PLA an toàn, quy tắc quanh máy in.</span></label>
+                    <label class="flex items-start gap-2 cursor-pointer"><input type="checkbox" class="mt-1 accent-amber-500"> <span><b>Thiết kế Tinkercad:</b> Độ dày, độ cao, ghép chữ, xuất STL.</span></label>
+                    <label class="flex items-start gap-2 cursor-pointer"><input type="checkbox" class="mt-1 accent-amber-500"> <span><b>Tư duy kích thước (mm):</b> Khoét rỗng, lắp ghép chính xác.</span></label>
+                    <label class="flex items-start gap-2 cursor-pointer"><input type="checkbox" class="mt-1 accent-amber-500"> <span><b>Cấu trúc Shell:</b> Thiết kế vách chắc chắn, tiết kiệm vật liệu.</span></label>
+                    <label class="flex items-start gap-2 cursor-pointer"><input type="checkbox" class="mt-1 accent-amber-500"> <span><b>Góc in & Support:</b> Hiểu overhang, tối ưu hướng in.</span></label>
+                    <label class="flex items-start gap-2 cursor-pointer"><input type="checkbox" class="mt-1 accent-amber-500"> <span><b>Dung sai lắp ráp:</b> Thiết kế chi tiết chuyển động, khớp nối.</span></label>
+                    <label class="flex items-start gap-2 cursor-pointer"><input type="checkbox" class="mt-1 accent-amber-500"> <span><b>Hậu kỳ sản phẩm:</b> Xả nhám, sơn Acrylic, hoàn thiện bề mặt.</span></label>
+                    <label class="flex items-start gap-2 cursor-pointer"><input type="checkbox" class="mt-1 accent-amber-500"> <span><b>Vận hành máy in 3D:</b> Bấm máy, bóc support dưới giám sát.</span></label>
+                    <label class="flex items-start gap-2 cursor-pointer"><input type="checkbox" class="mt-1 accent-amber-500"> <span><b>Thuyết trình ý tưởng:</b> Trình bày đồ án tự thiết kế.</span></label>
+                </div>
+            </section>
+
+            <!-- Chứng nhận -->
+            <section class="border-2 border-dashed border-amber-300 p-5 rounded-xl text-center bg-amber-50/30">
+                <h2 class="text-md font-extrabold text-amber-700 tracking-wider uppercase">Chứng Nhận Hoàn Thành Hành Trình</h2>
+                <div class="mt-3 grid grid-cols-1 md:grid-cols-2 gap-3 text-left">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-500">Giáo viên hướng dẫn</label>
+                        <input type="text" placeholder="Tên giáo viên" class="w-full mt-1 p-2 bg-white border border-slate-200 rounded text-sm outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-500">Ngày tốt nghiệp</label>
+                        <input type="date" class="w-full mt-1 p-2 bg-white border border-slate-200 rounded text-sm outline-none">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Nút hành động -->
+            <div class="flex justify-center gap-4 no-print pt-2">
+                <button onclick="window.print()" class="px-6 py-2.5 bg-amber-500 hover:bg-amber-600 text-white font-bold rounded-lg shadow transition flex items-center gap-2">
+                    <i class="fa-solid fa-print"></i> In / Xuất PDF
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
